@@ -10,6 +10,8 @@
 
 The phone is the stamp clerk, not the secret-keeper: it does not just know its owner's secrets, it executes every "agree" its owner taps — loans, 3 a.m. orders, texts to an ex — and the punchline lands on who pays the bill. One clear idea, in the phone's own first-person voice, with the twist at the end.
 
+Before writing the entry, `main.py` self-checks it against the bounty gate: one line, 1–200 characters, non-empty, no newline. The line itself is unchanged by the check — a gate failure refuses to write, nothing else.
+
 ## Run it
 
 ```sh
